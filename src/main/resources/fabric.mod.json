@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "ironclad_musket",
+  "version": "${version}",
+  "name": "Ironclad Musket",
+  "description": "A heavy black-powder musket with a slow reload, lead balls and powder charges.",
+  "authors": ["sasimasi"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.ironclad.musket.IroncladMusket"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
